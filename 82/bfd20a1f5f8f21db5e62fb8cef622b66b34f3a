@@ -1,0 +1,14 @@
+profile/README.md
+  h_460e25644b9301 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "82bfd20a1f5f8f21db5e62fb8cef622b66b34f3a",
+  "prompts": {},
+  "humans": {
+    "h_460e25644b9301": {
+      "author": "Oliver Kidd <oliver.kidd@hotmail.co.uk>"
+    }
+  }
+}
